@@ -7,9 +7,11 @@
 
 ## Demo Walkthrough
 
-[![Watch the demo](https://cdn.loom.com/sessions/thumbnails/90c2661a57de4f4ab0f0ed38b18ce29c-with-play.gif)](https://www.loom.com/share/90c2661a57de4f4ab0f0ed38b18ce29c)
+**[Watch the demo on Loom](https://www.loom.com/share/90c2661a57de4f4ab0f0ed38b18ce29c)**
 
 > A short walkthrough of MelodyMind in action — covering the CLI interface, a live multi-turn conversation, the agentic tool-call loop, and the guardrails in action.
+
+![MelodyMind UI](assets/Screenshot%202026-04-27%20132758.png)
 
 ---
 
